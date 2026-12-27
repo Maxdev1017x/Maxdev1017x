@@ -1,7 +1,7 @@
 <h1 align="center">Olá! Sou o Maxwell 👋</h1>
 
 <p align="center">
-  <b>Desenvolvedor Web | PHP, JavaScript e Python</b><br>
+  <b>Desenvolvedor Web | JavaScript, PHP e Python</b><br>
   Análise e Desenvolvimento de Sistemas • Gestão da Qualidade
 </p>
 
@@ -25,7 +25,7 @@
 
 Sou o tipo de desenvolvedor que **não apenas escreve código, mas entrega soluções de negócio**. Seja integrando sistemas via API, otimizando páginas web ou padronizando processos, meu foco é sempre gerar **valor tangível**.
 
-As tecnologias com as quais mais trabalhei são **PHP, JavaScript e Python**.
+As tecnologias com as quais mais trabalhei são **JavaScript, PHP e Python**.
 
 **O que me move?**
 Desafios que exigem mais do que sintaxe: **pensamento crítico, criatividade e proatividade**. Gosto de mergulhar em projetos onde a tecnologia é a ferramenta, mas o impacto na vida do usuário é o objetivo principal.
@@ -73,8 +73,8 @@ Antes de migrar para tecnologia, trabalhei 13 anos na indústria, em operações
 
 ### ⭐ Onde tenho mais experiência
 <p align="center">
-  <img height="48" alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
   <img height="48" alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img height="48" alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
   <img height="48" alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 </p>
 
@@ -137,7 +137,6 @@ Antes de migrar para tecnologia, trabalhei 13 anos na indústria, em operações
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Microsoft Office](https://img.shields.io/badge/Microsoft_Office-D83B01?style=for-the-badge&logo=microsoft-office&logoColor=white)
 ![SAP](https://img.shields.io/badge/SAP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)
-![AppSheet](https://img.shields.io/badge/AppSheet-4285F4?style=for-the-badge&logo=google&logoColor=white)
 ![Trello](https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white)
 
 <br>
